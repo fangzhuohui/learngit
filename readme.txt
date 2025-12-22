@@ -1,7 +1,12 @@
-听不听到
-这就这个旋律心不心跳
-你好，今天立秋
-她常会向往能回到那年她二十
-Creating a new branch is quick and simple
-you are so stupid
-what are you waiting for
+# learngit
+
+This repository is used to learn Git and GitHub basics.
+
+## What I learned
+- How to create a repository on GitHub
+- How to upload files
+- Basic Git concepts (commit, push, pull)
+- How to write a README
+
+## Notes
+This is a learning repository for practice.
